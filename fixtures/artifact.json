@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A-root",
+    "medium": "拓片",
+    "rightsHolder": "family-x"
+  },
+  {
+    "id": "A-print",
+    "medium": "现场印屏",
+    "cropOf": "A-root",
+    "rightsHolder": "museum-y"
+  },
+  {
+    "id": "A-txt",
+    "medium": "释文",
+    "rightsHolder": "univ-z"
+  },
+  {
+    "id": "A-bundle",
+    "medium": "网络展签",
+    "includes": [
+      "A-print",
+      "A-txt"
+    ]
+  }
+]

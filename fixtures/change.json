@@ -1,0 +1,21 @@
+[
+  {
+    "id": "Re-8",
+    "target": "A-root",
+    "kind": "授权修订",
+    "ref": "L-1r"
+  },
+  {
+    "id": "Re-9",
+    "target": "A-txt",
+    "kind": "字样更正",
+    "ref": "A-txt-r2"
+  },
+  {
+    "id": "Re-10",
+    "target": "A-bundle",
+    "kind": "撤换确认",
+    "ref": "Pub-6",
+    "partner": "univ-s"
+  }
+]

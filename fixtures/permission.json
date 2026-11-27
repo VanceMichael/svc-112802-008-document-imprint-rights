@@ -1,0 +1,55 @@
+[
+  {
+    "id": "L-1",
+    "target": "A-root",
+    "rights": [
+      "web",
+      "catalog"
+    ],
+    "region": [
+      "CN",
+      "SG"
+    ],
+    "validUntil": "2027-03-01",
+    "revision": 1
+  },
+  {
+    "id": "L-2",
+    "target": "A-print",
+    "rights": [
+      "web"
+    ],
+    "region": [
+      "CN",
+      "SG"
+    ],
+    "validUntil": "2027-03-01",
+    "revision": 1
+  },
+  {
+    "id": "L-3",
+    "target": "A-txt",
+    "rights": [
+      "web",
+      "catalog"
+    ],
+    "region": [
+      "CN"
+    ],
+    "validUntil": "2027-02-01",
+    "revision": 1
+  },
+  {
+    "id": "L-1r",
+    "target": "A-root",
+    "rights": [
+      "catalog"
+    ],
+    "region": [
+      "CN",
+      "SG"
+    ],
+    "validUntil": "2027-03-01",
+    "revision": 2
+  }
+]

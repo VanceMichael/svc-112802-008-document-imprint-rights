@@ -1,0 +1,22 @@
+[
+  {
+    "id": "Pub-6",
+    "citation": "study:seal:6",
+    "content": "A-bundle",
+    "channel": "web",
+    "region": "CN",
+    "downloadedBy": [
+      "univ-s"
+    ]
+  },
+  {
+    "id": "Pub-7",
+    "citation": "study:seal:7",
+    "content": "A-root",
+    "channel": "catalog",
+    "region": "SG",
+    "downloadedBy": [
+      "lib-b"
+    ]
+  }
+]
