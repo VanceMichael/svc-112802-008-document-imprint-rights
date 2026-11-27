@@ -22,5 +22,11 @@
       "A-print",
       "A-txt"
     ]
+  },
+  {
+    "id": "A-txt-r2",
+    "medium": "释文",
+    "parent": "A-txt",
+    "rightsHolder": "univ-z"
   }
 ]
